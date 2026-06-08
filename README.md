@@ -15,36 +15,77 @@
 </div>
 
 ---
-
 ## 👨‍💻 About Me
 
-```js
-const johann = {
-  brand: "Disneik",
-  role: "Web Developer & IT Support",
-  location: "Huánuco, Perú",
-  experience: [
-    "Dirección Regional de Transportes y Comunicaciones Huánuco",
-    "Dirección Regional de Educación Huánuco"
-  ],
-  focus: [
-    "Institutional Web Systems",
-    "Custom CMS",
-    "Backend APIs",
-    "Process Automation",
-    "Linux Servers",
-    "IT Infrastructure"
-  ],
-  technologies: [
-    "React",
-    "Node.js",
-    "MySQL",
-    "Docker",
-    "Nginx",
-    "Linux",
-    "Git",
-    "GitHub"
-  ],
-  currentGoal: "Build useful digital solutions for public institutions",
-  mindset: "Technology should simplify work and improve public services 🚀"
-};
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+### 🧑‍💻 Who I am
+
+I'm **Johann**, also known as **Disneik**.  
+I work in technology, web development and IT support, focused on creating digital solutions for public institutions.
+
+</td>
+<td width="50%">
+
+### 📍 Based in
+
+**Huánuco, Perú**  
+Working with institutional technology, digital platforms, servers and process automation.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🏢 Experience
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 🚦 DRTC Huánuco
+
+Dirección Regional de Transportes y Comunicaciones Huánuco
+
+**IT Support · Systems · Servers · Infrastructure**
+
+</td>
+<td align="center" width="50%">
+
+### 🎓 DRE Huánuco
+
+Dirección Regional de Educación Huánuco
+
+**Web Systems · Digital Platforms · Automation · CMS**
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🎯 Focus Areas
+
+<div align="center">
+
+| 💻 Area | 🚀 What I do |
+|---|---|
+| Institutional Web Systems | Development of digital platforms for public institutions |
+| Custom CMS | Admin panels for news, documents, users and content |
+| Backend APIs | REST APIs, authentication, roles and database connections |
+| Linux Servers | Deployment with Nginx, PM2, Docker and VPS management |
+| IT Infrastructure | Technical support, networks, systems and troubleshooting |
+| Automation | Workflows and tools to optimize repetitive processes |
+
+</div>
